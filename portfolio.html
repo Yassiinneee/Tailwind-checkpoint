@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+  <!-- Header -->
+  <header class="bg-gray-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold ">Yassine Kalthoum</h1>
+      <nav>
+        <ul class="flex space-x-4">
+          <li><a href="#home" class="hover:text-gray-300">Home</a></li>
+          <li><a href="#projects" class="hover:text-gray-300">Projects</a></li>
+          <li><a href="#contact" class="hover:text-gray-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-cover bg-center h-80 flex items-center justify-center"
+           style="background-image: url('https://blog.lesjeudis.com/wp-content/uploads/2022/06/le-developpement-web-banniere.png')">
+    <div class="text-center text-white p-4">
+      <h2 class="text-4xl font-bold mb-4 text-white-700 ">Hello, I am Yassine</h2>
+      <p class="text-2xl text-white ">A passionate developer creating innovative solutions.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="py-12 bg-gray-100">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">My Skills</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="bg-white p-4 hover:text-blue-500 rounded shadow">HTML/CSS</div>
+        <div class="bg-white p-4 hover:text-blue-500 rounded shadow">JavaScript</div>
+        <div class="bg-white p-4 hover:text-blue-500 rounded shadow">Tailwind CSS</div>
+        <div class="bg-white p-4 hover:text-blue-500 rounded shadow">React JS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-12">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">My Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded shadow p-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg3ysWc4m-Io6A0oAVXqNA9hmkst3zDAIlXA&s" alt="Project 1" class="w-full h-48 rounded object-cover mb-4">
+          <h3 class="text-xl font-bold">Quiz/Trivia Game Application</h3>
+          <p>A fun and interactive app that fetches questions from a public trivia API (like OpenTDB). The user answers questions, and the app tracks their score and displays the results at the end.</p>
+        </div>
+        <div class="bg-white rounded shadow p-4">
+          <img src="https://receiptix.io/assets/images/default-card.webp" alt="Project 2" class="w-full h-48 rounded object-cover mb-4">
+          <h3 class="text-xl font-bold">Simple Expense Tracker App</h3>
+          <p>An application for personal finance management. Users can log their income and expenses, assign categories (e.g., food, rent, salary), and view a total balance.</p>
+        </div>
+        <div class="bg-white rounded shadow p-4">
+          <img src="https://static.vecteezy.com/system/resources/previews/000/257/165/non_2x/vector-minimal-weather-app-screens.jpg" alt="Project 3" class="w-full h-48 rounded object-cover mb-4">
+          <h3 class="text-xl font-bold">Interactive Weather App Clone</h3>
+          <p>An application that displays the current weather and forecast for a given city. It would use a public weather API to fetch data and present it clearly and visually.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-12 bg-gray-100">
+    <div class="container mx-auto max-w-md">
+      <h2 class="text-3xl font-bold text-center mb-8">Contact Me</h2>
+      <form class="space-y-4">
+        <input type="text" placeholder="Name" class="w-full p-2 border rounded">
+        <input type="email" placeholder="Email" class="w-full p-2 border rounded">
+        <textarea placeholder="Message" class="w-full p-2 border rounded"></textarea>
+        <button type="submit" class="w-full bg-gray-800 text-white p-2 rounded hover:bg-gray-700">
+          Send
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 text-center">
+    <div class="flex justify-center space-x-4 mb-4">
+      <a href="#" class="text-xl">Facebook</a>
+      <a href="#" class="text-xl"> Instagram</a>
+      <a href="#" class="text-xl"> Pinterest </a>
+      <a href="#" class="text-xl"> Github </a>
+    </div>
+    <p>&copy; 2025 Yassine Kalthoum using tailwindcss. All rights reserved.</p>
+  </footer>
+</body>
+</html>

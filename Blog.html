@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YK Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+  <!-- Header -->
+  <header class="bg-yellow-900 shadow p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-white">YK Blog</h1>
+      <nav>
+        <ul class="flex space-x-4">
+          <li><a href="#" class="text-gray-100 hover:text-blue-500">Home</a></li>
+          <li><a href="#" class="text-gray-100 hover:text-blue-500">Categories</a></li>
+          <li><a href="#" class="text-gray-100 hover:text-blue-500">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Featured Posts -->
+  <section class="py-12 bg-gray-200">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8 ">Featured Posts</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 ">
+        <div class="bg-white rounded shadow overflow-hidden p-2 ">
+          <img src="https://backend.liverpoolfc.com/sites/default/files/styles/sm/public/2024-08/ucl-fixtures-300824.webp?itok=QcujyNax" alt="Post 1" class="w-full h-48  object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-bold mb-2">⚽ Sport - Champions League</h3>
+            <p class="text-gray-600">🏆 The X-Factor of the UCL: How Liverpool Mastered the Tactical Shift in the Group Stages (Strategic Analysis).</p>
+          </div>
+        </div>
+        <div class="bg-white rounded shadow overflow-hidden p-2">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMoMWv7zWXYPOS7_uGqP02vzxJnZnP8HoW0Q&s" alt="Post 2" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-bold mb-2">🤝 Networking</h3>
+            <p class="text-gray-600">🤫 The Networking Mistake Everyone Makes (And How to Turn It into an Opportunity) (Sharp and actionable advice).</p>
+          </div>
+        </div>
+        <div class="bg-white rounded shadow overflow-hidden p-2 ">
+          <img src="https://www.ece.fr/wp-content/uploads/sites/2/2024/04/saas-concept-collage.jpg?w=1480&h=800&crop=1" alt="Post 3" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="text-xl font-bold mb-2">☁️ Cloud Computing</h3>
+            <p class="text-gray-600">🔒 Zero Trust and Cloud Native: 3 Golden Rules for Securing Your Applications in [Year] (Security / Technical Trends).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="py-12 bg-gray-100">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Categories</h2>
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4  justify-center ">
+        <span class="bg-gray-300 px-3 py-1 rounded-full text-center hover:text-red-400">Technology</span>
+        <span class="bg-gray-300 px-3 py-1 rounded-full text-center hover:text-red-400">Travel</span>
+        <span class="bg-gray-300 px-3 py-1 rounded-full text-center hover:text-red-400">Sport</span>
+        <span class="bg-gray-300 px-3 py-1 rounded-full text-center hover:text-red-400">Gaming</span>
+        <span class="bg-gray-300 px-3 py-1 rounded-full text-center hover:text-red-400">Cryptocurrency</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Posts -->
+  <section class="py-12 bg-gray-200">
+    <div class="container mx-auto max-w-2xl">
+      <h2 class=" text-2xl font-bold text-center mb-8">Recent Posts</h2>
+      <ul class=" Grid grid grid-cols-1 md:grid-cols-4 gap-2  justify-around text-center">
+        <li class="border-b pb-4">
+
+          <h3 class="text-xl font-bold cursor-pointer">Post Title 1</h3>
+          <p class="text-gray-500">November 17, 2025</p>
+        </li>
+        <li class="border-b pb-4">
+          <h3 class="text-xl font-bold cursor-pointer">Post Title 2</h3>
+          <p class="text-gray-500">November 16, 2025</p>
+        </li>
+        <li class="border-b pb-4">
+          <h3 class="text-xl font-bold cursor-pointer">Post Title 3</h3>
+          <p class="text-gray-500">November 15, 2025</p>
+        </li>
+        <li class="border-b pb-4">
+          <h3 class="text-xl font-bold cursor-pointer">Post Title 4</h3>
+          <p class="text-gray-500">November 14, 2025</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="py-12 bg-gray-100">
+    <div class="container mx-auto max-w-md">
+      <h2 class="text-3xl font-bold text-center mb-8">Subscribe to Newsletter</h2>
+      <form class="space-y-4">
+        <input type="email" placeholder="Your Email" class="w-full p-2 border rounded">
+        <button type="submit" class="w-full bg-gray-400 text-white p-2 rounded hover:bg-gray-500">
+          Subscribe
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-yellow-900 text-white p-4 text-center">
+    <div class="flex justify-center space-x-4 mb-4">
+      <a href="#" class="text-xl"> Instagram</a>
+      <a href="#" class="text-xl">Truth Social </a>
+      <a href="#" class="text-xl"> VK</a>
+    </div>
+    <p>&copy; 2025 YK Blog using tailwindcss. All rights reserved.</p>
+  </footer>
+</body>
+</html>
